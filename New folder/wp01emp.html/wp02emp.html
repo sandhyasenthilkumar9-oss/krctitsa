@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<head>
+    <title>EMPLOYEE SALARY ALLOWANCEMENT</title>
+
+    <script>
+        function btnFind_onclick() {
+            var sal=numsal.value;
+            sal=parseFloat(sal);
+            var hra=sal * 20/100;
+            var da=sal * 15/100;
+            var pf=sal * 35/100;
+            var gpay=sal + hra + da;
+            var npay=gpay - pf;
+            numhra.value=hra.toFixed(2);
+            numda.value=da.toFixed(2);
+            numpf.value=pf.toFixed(2);
+            numgpay.value=gpay.toFixed(2);
+            numpay.value=npay.toFixed(2);
+        } 
+    </script>
+
+</head>
+
+<table border="2">
+
+    <tr>
+        <td>
+Employee ID
+        </td>
+    <td>
+    <input
+    type="number" id="numid"
+    placeholder="0"/>
+    </td>
+    </tr>
+
+    <tr>
+        <td>
+            Employee name
+        </td>
+        <td>
+            <input
+            type="number" id="tbxename"
+            placeholder="Unknown" />
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            Salary
+        </td>
+        <td>
+            <input
+            type="number" id="numsal" step="any"
+            placeholder="0.0" />
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            House Rent Allowance
+        </td>
+        <td>
+            <input
+            type="number" id="numhra" step="any"
+            placeholder="0.0" />
+        </td>
+        </tr>
+    
+    <tr>
+        <td>
+            Dearness Allowance
+        </td>
+        <td>
+            <input
+            type="number" id="numda" step="any"
+            placeholder="0.0" readonly="readonly" />
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            Provident fund
+        </td>
+        <td>
+            <input
+            type="number" id="numpf" step="any"
+            placeholder="0.0" readonly="readonly" />
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            Gross Pay
+        </td>
+        <td>
+            <input
+            type="number" id="numgpay" step="any" placeholder="0.0" readonly="readonly" />
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            Net Pay
+        </td>
+        <td>
+            <input type="number" id="numpay" step="any" placeholder="0.0" readonly="readonly" />
+        </td>
+        </tr>
+        <tr>
+        <td>
+            <input type="button" value="Cancel" onclick="location.href='wp02emp.html';">
+        </td>
+        <td>
+            <input type="button" value="Find" onclick="btnFind_onclick();">
+        </td>
+        </tr>
+        </table>
+
+
+
